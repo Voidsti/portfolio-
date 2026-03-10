@@ -1,0 +1,70 @@
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body with background image */
+body {
+    font-family: Arial, sans-serif;
+    background: url("background.jpg") no-repeat center center/cover;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Container box */
+.container {
+    background: rgba(0,0,0,0.6); /* semi-transparent */
+    color: white;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    width: 90%;
+    max-width: 500px;
+}
+
+/* Video styling */
+.container video {
+    width: 100%;
+    max-height: 300px;
+    border-radius: 10px;
+}
+
+/* Gallery images */
+.gallery {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.gallery img {
+    width: 45%;
+    max-width: 200px;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* Buttons inside the container */
+.buttons {
+    margin-top: 20px;
+}
+
+.buttons a {
+    display: inline-block;
+    padding: 10px 20px;
+    margin: 5px;
+    background: white;
+    color: black;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.buttons a:hover {
+    background: #ddd;
+}

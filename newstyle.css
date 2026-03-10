@@ -1,0 +1,24 @@
+.personal-info{
+    text-align:center;
+    color:white;
+    margin-bottom:20px;
+}
+
+.personal-info h2{
+    margin-top:10px;
+}
+
+.buttons a{
+    display:inline-block;
+    margin:10px;
+    padding:10px 20px;
+    background:white;
+    color:black;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+.buttons a:hover{
+    background:#ddd;
+}
+

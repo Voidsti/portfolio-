@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Video</title>
+<link rel="stylesheet" href="vidstyle.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Last Page.</h1>
+
+    <video id="myVideo" width="100%" controls>
+        <source src="myvideo.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+
+    <!-- Gallery with 2 pictures -->
+    <div class="gallery">
+        <img src="img1.jpg" alt="img 1">
+        <img src="img2.jpg" alt="img 2">
+    </div>
+
+    <div class="buttons">
+        <a href="index.html">Bumalik sa nakaraan</a>
+    </div>
+
+</div>
+
+<script>
+    const params = new URLSearchParams(window.location.search);
+    const autoplay = params.get('autoplay');
+
+    if (autoplay === '1') {
+        const video = document.getElementById('myVideo');
+        video.play();
+    }
+</script>
+
+</body>
+</html>
